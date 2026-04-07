@@ -1,0 +1,2 @@
+numpy>=1.24,<3
+# scipy optional — assignment scripts use NumPy only (SciPy can fail on Windows if the paging file is too small)
